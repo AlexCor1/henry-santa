@@ -34,7 +34,9 @@ export default function henryPwa() {
     generateBundle(_, bundle) {
       const built = Object.keys(bundle).filter(f => !f.endsWith('.map'));
       const pub = listFiles(publicDir).map(p => relative(publicDir, p).split(sep).join('/'))
-        .filter(f => !f.startsWith('.') && !f.endsWith('.txt'));
+        .filter(f => !f.startsWith('.') && !f.endsWith('.txt'))
+        // PixelLab tries, old placeholders and unused art stay online but are not downloaded up front.
+        .filter(f => !/^assets\/(generated|placeholder|bg)\/|^assets\/icons\/detailed\//.test(f));
       const files = [...new Set([...built, ...pub])].sort();
       const urls = files.map(f => '/' + f).concat('/');
       // Version = hash of this template, the file list and the built code, so any change installs a fresh cache.
