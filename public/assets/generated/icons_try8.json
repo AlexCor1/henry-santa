@@ -1,0 +1,19 @@
+{
+  "request": {
+    "description": "simple flat pixel art UI icon sheet, 8 separate icons in a neat grid of 4 columns and 2 rows with lots of empty space between them, each icon centered in its own square cell, minimal detail, big simple shapes, 2 or 3 flat colours per icon, dark outline, no texture: 1 plain round gold coin with no symbol, 2 gold king crown with three points, 3 white stopwatch, 4 yellow lightning bolt, 5 clenched fist, 6 plain teal drink can, 7 grey gear cog, 8 wooden treasure chest",
+    "negative_description": "text, letters, numbers, logo, brand, background, frame, border, blurry, texture, gradient, highlights, small details, realistic, overlapping icons, character, person",
+    "image_size": {
+      "width": 256,
+      "height": 128
+    },
+    "text_guidance_scale": 8,
+    "outline": "single color black outline",
+    "shading": "flat shading",
+    "detail": "low detail",
+    "no_background": true
+  },
+  "usage": {
+    "type": "generations",
+    "generations": 1
+  }
+}

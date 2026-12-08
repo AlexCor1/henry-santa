@@ -1,0 +1,11 @@
+{
+  "description": "pixel art game item icon sheet, 12 separate small icons in a neat grid of 4 columns and 3 rows, each icon centered in its own square cell with empty space around it, bold chunky readable shapes: row 1: brown paper shopping bag with two rope handles, open parchment scroll with rolled ends, golden king crown with three points and red gems, tall plain teal soda can with silver top and no logo; row 2: red gift box with yellow ribbon and bow on top, smartphone with screen and vibration lines on both sides, grey padlock with round metal shackle, black musical eighth note; row 3: white loudspeaker with curved sound waves, white loudspeaker with red X, three yellow four-pointed sparkle stars, blue gift box with white ribbon",
+  "negativeDescription": "text, letters, numbers, logo, brand, label, background, frame, border, blurry, overlapping icons, character, person",
+  "imageSize": { "width": 128, "height": 96 },
+  "styleImage": "public/assets/generated/icons_style_ref.png",
+  "styleStrength": 50,
+  "outline": "single color black outline",
+  "shading": "medium shading",
+  "detail": "medium detail",
+  "textGuidanceScale": 8
+}

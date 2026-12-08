@@ -1,0 +1,12 @@
+{
+  "description": "tiny pixel art UI icon sheet, 12 separate small icons in a neat grid of 4 columns and 3 rows, each icon centered in its own square cell with empty space around it, very simple bold readable shapes, few colours, thick black outline: row 1: brown paper shopping bag with handles, pink cat paw print, beige rolled paper scroll, golden king crown with red gems; row 2: round shiny gold coin, red gift box with yellow ribbon bow, grey metal padlock, purple music note; row 3: white loudspeaker with sound waves, white loudspeaker with red X, smartphone with vibration lines, white sparkle stars",
+  "negativeDescription": "text, letters, numbers, logo, brand, label, background, frame, border, blurry, tiny details, overlapping icons, character, person, gradient",
+  "imageSize": {
+    "width": 128,
+    "height": 96
+  },
+  "outline": "single color black outline",
+  "shading": "basic shading",
+  "detail": "low detail",
+  "textGuidanceScale": 8
+}

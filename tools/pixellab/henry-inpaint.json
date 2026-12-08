@@ -1,0 +1,13 @@
+{
+  "image": "public/assets/generated/henry_try2_flipped.png",
+  "mask": "public/assets/generated/henry_body_mask.png",
+  "description": "chibi pixel art hero, stocky broad-shouldered strong body, wide chest, thick muscular arms, black tank top, beige khaki pants, standing idle",
+  "negativeDescription": "skinny, thin arms, frail, bodybuilder, weapon, text, background",
+  "imageSize": { "width": 64, "height": 64 },
+  "outline": "single color black outline",
+  "shading": "medium shading",
+  "detail": "medium detail",
+  "view": "side",
+  "direction": "east",
+  "textGuidanceScale": 8
+}

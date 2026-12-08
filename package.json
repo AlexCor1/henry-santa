@@ -1,0 +1,17 @@
+{
+  "name": "henry",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Henry: an incremental (infinite) web game",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sprite": "node tools/pixellab/generate.mjs"
+  },
+  "devDependencies": {
+    "@pixellab-code/pixellab": "^1.0.2",
+    "vite": "^6.0.0"
+  }
+}

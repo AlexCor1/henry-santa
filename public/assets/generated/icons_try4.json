@@ -1,0 +1,19 @@
+{
+  "request": {
+    "description": "pixel art game item icon sheet, 8 separate inventory icons arranged in a neat grid of 4 columns and 2 rows with empty space between them, each icon centered in its own square cell: 1 brown paper shopping bag with two handles, 2 open parchment scroll with rolled ends, 3 golden king crown with red gems, 4 tall plain teal soda can with no logo, 5 red gift box with yellow ribbon bow, 6 grey padlock with round shackle, 7 white loudspeaker with sound waves, 8 black music note, bold chunky simple shapes, bright colours, RPG shop icons",
+    "negative_description": "text, letters, numbers, logo, brand, label, background, frame, border, blurry, overlapping icons, character, person",
+    "image_size": {
+      "width": 256,
+      "height": 128
+    },
+    "text_guidance_scale": 8,
+    "outline": "single color black outline",
+    "shading": "medium shading",
+    "detail": "medium detail",
+    "no_background": true
+  },
+  "usage": {
+    "type": "generations",
+    "generations": 1
+  }
+}

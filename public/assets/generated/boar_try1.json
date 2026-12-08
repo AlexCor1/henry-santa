@@ -1,0 +1,21 @@
+{
+  "request": {
+    "description": "chibi pixel art wild boar game enemy, stocky round body, big head, short legs, bristly brown fur with a darker mane along the back, two small white tusks, pink snout, angry eyes, side view facing left, full body, standing",
+    "negative_description": "human, rider, saddle, horse, pig farm, cute pink pig, text, background, ground, shadow, blurry",
+    "image_size": {
+      "width": 64,
+      "height": 64
+    },
+    "text_guidance_scale": 8,
+    "outline": "single color black outline",
+    "shading": "medium shading",
+    "detail": "medium detail",
+    "view": "side",
+    "direction": "west",
+    "no_background": true
+  },
+  "usage": {
+    "type": "generations",
+    "generations": 1
+  }
+}

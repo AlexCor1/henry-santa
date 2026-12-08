@@ -1,0 +1,19 @@
+{
+  "request": {
+    "description": "pixel art game item icon sheet, 8 separate inventory icons arranged in a neat grid of 4 columns and 2 rows with empty space between them, each icon centered in its own square cell: 1 big five-pointed yellow star, 2 white loudspeaker with red cross mark, 3 smartphone with vibration lines on both sides, 4 three yellow sparkle stars, 5 white music note, 6 wooden treasure chest with gold trim, 7 pink cat paw print, 8 white loudspeaker with curved sound waves, bold chunky simple shapes, bright colours, RPG shop icons",
+    "negative_description": "text, letters, numbers, logo, brand, label, background, frame, border, blurry, overlapping icons, character, person",
+    "image_size": {
+      "width": 256,
+      "height": 128
+    },
+    "text_guidance_scale": 8,
+    "outline": "single color black outline",
+    "shading": "medium shading",
+    "detail": "medium detail",
+    "no_background": true
+  },
+  "usage": {
+    "type": "generations",
+    "generations": 1
+  }
+}

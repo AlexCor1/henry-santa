@@ -1,0 +1,19 @@
+{
+  "request": {
+    "description": "simple flat pixel art UI icon sheet, 8 separate icons in a neat grid of 4 columns and 2 rows with lots of empty space between them, each icon centered in its own square cell, minimal detail, big simple shapes, 2 or 3 flat colours per icon, dark outline, no texture: 1 white speaker symbol with three curved sound wave lines, 2 white speaker symbol with a red X next to it, 3 white music note symbol, 4 white mobile phone with zigzag vibration lines on both sides, 5 grey speaker symbol with two sound wave lines, 6 grey speaker symbol with red slash, 7 two white beamed music notes, 8 black mobile phone",
+    "negative_description": "text, letters, numbers, logo, brand, background, frame, border, blurry, texture, gradient, highlights, small details, realistic, overlapping icons, character, person",
+    "image_size": {
+      "width": 256,
+      "height": 128
+    },
+    "text_guidance_scale": 8,
+    "outline": "single color black outline",
+    "shading": "flat shading",
+    "detail": "low detail",
+    "no_background": true
+  },
+  "usage": {
+    "type": "generations",
+    "generations": 1
+  }
+}

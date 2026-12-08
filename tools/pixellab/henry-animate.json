@@ -1,0 +1,13 @@
+{
+  "reference": "public/assets/generated/henry_try6_fixed.png",
+  "description": "stocky muscular young man with messy brown hair, grey glasses, plain black tank top, beige khaki pants, dark sneakers",
+  "negative": "tattoo, wristband, weapon, text, background, extra limbs",
+  "view": "side",
+  "direction": "east",
+  "animations": {
+    "punch": { "action": "punching forward with right fist" },
+    "idle": { "action": "breathing idle, standing still" },
+    "cheer": { "action": "cheering, raising fist in the air" },
+    "drink": { "action": "drinking from a can" }
+  }
+}

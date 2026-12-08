@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#151a2b" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Henry</title>
+    <link rel="preload" href="/fonts/press-start-2p-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- The whole game lives in a fixed 9:16 portrait frame, letterboxed on wide screens. -->
+    <div id="app">
+      <header id="hud">
+        <div class="row">
+          <div class="stat fr f-chip" id="gold-stat"><span class="ico-slot" data-icon="gold"></span><span id="gold">0</span></div>
+          <div class="stat fr f-chip"><span class="ico-slot" data-icon="stage"></span><span id="stage">1</span></div>
+          <button class="stat fr d f-chip" id="legend-stat" aria-label="Renaissance"><span class="ico-slot" data-icon="legend"></span><span id="legend">0</span><span class="dot" id="rb-dot" hidden></span></button>
+          <button id="menu-btn" class="fr d f-dark" aria-label="Réglages et statistiques"><span class="ico-slot" data-icon="gear"></span></button>
+        </div>
+        <div class="row level">
+          <div id="level-badge"><span class="ico-slot" data-icon="xp"></span><span id="level">1</span></div>
+          <div class="bar xp"><div id="xpbar"></div><span id="xptext"></span></div>
+        </div>
+      </header>
+
+      <section id="arena">
+        <div id="enemy-info">
+          <div id="enemy-row"><div id="enemy-name">...</div><div id="pips"></div></div>
+          <div class="bar hp"><div id="hptrail"></div><div id="hpbar"></div><span id="hptext"></span></div>
+          <div id="area-name"></div>
+        </div>
+        <canvas id="scene" width="360" height="288"></canvas>
+        <div id="boss-timer" hidden><div class="bar timer"><div id="timerbar"></div></div><span id="timertext"></span></div>
+        <button id="retry" class="fr d f-red" hidden>Réaffronter le boss!</button>
+        <div id="tap-hint">TAPE POUR FRAPPER!</div>
+        <div id="tut" hidden><span></span></div>
+        <div id="buff" class="fr f-plate" hidden><span id="buff-icon"></span><div><div id="buff-name"></div><div class="bar"><div id="buffbar"></div></div></div></div>
+      </section>
+
+      <div id="actionbar">
+        <button id="power-btn" class="fr d f-red" aria-label="Super Coup"><span class="ico-slot" data-icon="power"></span><div class="cd" id="power-cd"></div><span class="lbl" id="power-lbl">SUPER</span></button>
+        <div id="stats"></div>
+        <button id="sheet-btn" class="fr d f-gold" aria-label="Ouvrir le menu" aria-expanded="false"><span class="ico-slot" data-icon="shop"></span><span class="lbl">MENU</span><span class="dot" id="menu-dot" hidden></span></button>
+        <button id="drink-btn" class="fr d f-blue" aria-label="Boisson énergisante"><span id="drink-icon"></span><div class="fill"><div id="energybar"></div></div><span class="lbl" id="drink-lbl">0%</span></button>
+      </div>
+
+      <!-- Shop, Pets, Quests, Legend and Trophy live in a sheet that slides up from behind the action bar. -->
+      <div id="sheet" aria-hidden="true">
+      <button id="sheet-close" aria-label="Fermer le menu"><span></span></button>
+      <nav id="tabs">
+        <button class="tab fr d f-dark active" data-tab="upgrades-pane"><span class="ico-slot" data-icon="shop"></span>Boutique<span class="dot" id="up-dot" hidden></span></button>
+        <button class="tab fr d f-dark" data-tab="pets-pane"><span class="ico-slot" data-icon="paw"></span>Animaux<span class="dot" id="pet-dot" hidden></span></button>
+        <button class="tab fr d f-dark" data-tab="quests-pane"><span class="ico-slot" data-icon="scroll"></span>Quêtes<span class="dot" id="quest-dot" hidden></span></button>
+        <button class="tab fr d f-dark" data-tab="perks-pane"><span class="ico-slot" data-icon="crit"></span>Atouts<span class="dot" id="perk-dot" hidden></span></button>
+        <button class="tab fr d f-dark" data-tab="trophy-pane"><span class="ico-slot" data-icon="best"></span>Trophées</button>
+      </nav>
+
+      <section id="panel">
+        <div id="upgrades-pane" class="tabpane">
+          <div id="buy-modes">
+            <span>Acheter</span>
+            <button class="mode fr d f-dark active" data-mode="1">x1</button>
+            <button class="mode fr d f-dark" data-mode="10">x10</button>
+            <button class="mode fr d f-dark" data-mode="max">MAX</button>
+          </div>
+          <div id="upgrades"></div>
+        </div>
+        <div id="pets-pane" class="tabpane" hidden>
+          <p class="pane-note">Les animaux se battent aux côtés d'Henry. Ils restent avec lui quand il renaît.</p>
+          <div id="pets"></div>
+        </div>
+        <div id="quests-pane" class="tabpane" hidden>
+          <div id="quests"></div>
+        </div>
+        <div id="trophy-pane" class="tabpane" hidden>
+          <div id="ach-head"><span id="ach-count"></span><div class="bar"><div id="ach-bar"></div></div><span id="ach-bonus"></span></div>
+          <div id="achievements"></div>
+        </div>
+        <div id="perks-pane" class="tabpane" hidden>
+          <p class="pane-note" id="pp-text"></p>
+          <div id="perks"></div>
+        </div>
+      </section>
+      </div>
+
+      <canvas id="fx"></canvas>
+      <div id="toasts"></div>
+      <div id="modal" hidden></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

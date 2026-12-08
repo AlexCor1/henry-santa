@@ -1,0 +1,21 @@
+{
+  "request": {
+    "description": "pixel art game hero, broad-shouldered muscular stocky young man, big buff arms, thick neck, wide chest, messy fluffy dark brown hair, thin grey rectangular glasses, cheeky confident one-sided smirk, tan skin, tight black tank top, beige khaki pants, black sneakers with white soles, standing idle pose, full body",
+    "negative_description": "skinny, thin arms, slim, frail, nerd, hat, helmet, beard, weapon, text, background",
+    "image_size": {
+      "width": 64,
+      "height": 64
+    },
+    "text_guidance_scale": 8,
+    "outline": "single color black outline",
+    "shading": "medium shading",
+    "detail": "medium detail",
+    "view": "side",
+    "direction": "east",
+    "no_background": true
+  },
+  "usage": {
+    "type": "generations",
+    "generations": 1
+  }
+}

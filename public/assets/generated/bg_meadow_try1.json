@@ -1,0 +1,20 @@
+{
+  "request": {
+    "description": "pixel art side-scrolling game background, sunny meadow, bright blue sky with a few fluffy white clouds, soft distant blue mountains, rolling green hills with round trees, a flat grassy ground strip along the bottom with small flowers, cheerful, wide landscape, no characters",
+    "negative_description": "characters, people, animals, text, ui, buildings, perspective road, dark, night, blurry",
+    "image_size": {
+      "width": 120,
+      "height": 96
+    },
+    "text_guidance_scale": 8,
+    "outline": "lineless",
+    "shading": "medium shading",
+    "detail": "medium detail",
+    "view": "side",
+    "no_background": false
+  },
+  "usage": {
+    "type": "generations",
+    "generations": 1
+  }
+}

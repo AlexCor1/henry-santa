@@ -1,0 +1,13 @@
+{
+  "description": "chibi pixel art game hero with a big head, same face as the reference: messy fluffy dark brown hair, thin grey rectangular glasses, cheeky one-sided smirk. Stocky broad-shouldered body, thick strong arms, wide chest, black tank top, beige khaki pants, black sneakers with white soles, standing idle pose, full body",
+  "negativeDescription": "skinny, thin arms, frail, small head, realistic proportions, bodybuilder, hat, helmet, beard, weapon, text, background",
+  "imageSize": { "width": 64, "height": 64 },
+  "outline": "single color black outline",
+  "shading": "medium shading",
+  "detail": "medium detail",
+  "view": "side",
+  "direction": "east",
+  "textGuidanceScale": 8,
+  "initImage": "public/assets/generated/henry_try2_flipped.png",
+  "initImageStrength": 250
+}

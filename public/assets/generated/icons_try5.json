@@ -1,0 +1,19 @@
+{
+  "request": {
+    "description": "pixel art game item icon sheet, 8 separate inventory icons arranged in a neat grid of 4 columns and 2 rows with empty space between them, each icon centered in its own square cell: 1 golden trophy cup, 2 shiny gold coin, 3 red flag on a wooden pole, 4 yellow star, 5 white stopwatch, 6 yellow lightning bolt, 7 clenched fist punching, 8 grey gear cog, bold chunky simple shapes, bright colours, RPG shop icons",
+    "negative_description": "text, letters, numbers, logo, brand, label, background, frame, border, blurry, overlapping icons, character, person",
+    "image_size": {
+      "width": 256,
+      "height": 128
+    },
+    "text_guidance_scale": 8,
+    "outline": "single color black outline",
+    "shading": "medium shading",
+    "detail": "medium detail",
+    "no_background": true
+  },
+  "usage": {
+    "type": "generations",
+    "generations": 1
+  }
+}

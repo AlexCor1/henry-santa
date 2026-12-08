@@ -1,0 +1,19 @@
+{
+  "request": {
+    "description": "pixel art game sprite sheet, 4 separate small cute chibi pet sidekick characters in a row, each centered in its own square cell with empty space between them, all side view facing right, full body, standing: 1 chubby orange tabby cat wearing a red sweatband, 2 grey pigeon flying with a gold coin in its beak, 3 small round grey robot with a dumbbell, 4 chubby black cat wearing a red sweatband",
+    "negative_description": "text, letters, logo, background, ground, shadow, frame, border, blurry, human, overlapping",
+    "image_size": {
+      "width": 128,
+      "height": 32
+    },
+    "text_guidance_scale": 8,
+    "outline": "single color black outline",
+    "shading": "medium shading",
+    "detail": "low detail",
+    "no_background": true
+  },
+  "usage": {
+    "type": "generations",
+    "generations": 1
+  }
+}

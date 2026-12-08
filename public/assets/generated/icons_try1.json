@@ -1,0 +1,19 @@
+{
+  "request": {
+    "description": "pixel art game item icon sheet, 8 separate inventory icons arranged in a neat grid of 4 columns and 2 rows with empty space between them, each icon centered in its own square cell: 1 flexing muscular arm bicep, 2 grey iron dumbbell, 3 pair of grey eyeglasses with a sparkle, 4 brown money bag with gold coins, 5 red target crosshair bullseye, 6 small white mini fridge, 7 large plain teal soda can with no logo, 8 pair of red boxing gloves, bold chunky shapes, bright colours, RPG shop icons",
+    "negative_description": "text, letters, numbers, logo, brand, label, background, frame, border, blurry, overlapping icons, character, person",
+    "image_size": {
+      "width": 256,
+      "height": 128
+    },
+    "text_guidance_scale": 8,
+    "outline": "single color black outline",
+    "shading": "medium shading",
+    "detail": "medium detail",
+    "no_background": true
+  },
+  "usage": {
+    "type": "generations",
+    "generations": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "request": {
+    "description": "tiny pixel art UI icon sheet, 16 separate small icons in a neat grid of 4 columns and 4 rows, each icon centered in its own square cell with empty space around it, very simple bold readable shapes, few colours, thick black outline: row 1: brown shopping bag, white paw print, rolled parchment scroll, golden crown; row 2: golden trophy cup, shiny gold coin, red flag on a pole, yellow star; row 3: white stopwatch, yellow lightning bolt, clenched fist, plain cyan drink can with no logo; row 4: grey gear cog, wooden treasure chest, red gift box with yellow ribbon, grey padlock",
+    "negative_description": "text, letters, numbers, logo, brand, label, background, frame, border, blurry, tiny details, overlapping icons, character, person, gradient",
+    "image_size": {
+      "width": 128,
+      "height": 128
+    },
+    "text_guidance_scale": 8,
+    "outline": "single color black outline",
+    "shading": "basic shading",
+    "detail": "low detail",
+    "no_background": true
+  },
+  "usage": {
+    "type": "generations",
+    "generations": 1
+  }
+}

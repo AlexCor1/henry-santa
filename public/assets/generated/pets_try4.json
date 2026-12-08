@@ -1,0 +1,19 @@
+{
+  "request": {
+    "description": "pixel art game sprite sheet, 4 separate small cute chibi animal sidekick sprites in a row, each centered in its own square cell with empty space between them, all in profile side view facing right, full body: 1 chubby orange tabby cat with pointy ears and a red sweatband on its head, walking, 2 plump grey pigeon flying with wings up, holding a shiny gold coin in its beak, 3 chubby orange tabby cat with pointy ears and long tail and a red sweatband, standing, 4 plump grey pigeon with a gold coin in its beak, flapping",
+    "negative_description": "text, letters, logo, background, ground, shadow, frame, border, blurry, human, person, costume, dog, front view, overlapping",
+    "image_size": {
+      "width": 128,
+      "height": 32
+    },
+    "text_guidance_scale": 8,
+    "outline": "single color black outline",
+    "shading": "medium shading",
+    "detail": "low detail",
+    "no_background": true
+  },
+  "usage": {
+    "type": "generations",
+    "generations": 1
+  }
+}
